@@ -1,7 +1,7 @@
+# CLAUDE.md: data-analytics-portfolio
+
 ## Hub
 This is one of Nurs's projects. Before starting, read nurgalinursultan14-afk/desktop-tutorial: PROJECTS.md and ROLES.md. After each task, post your 5-line report as a comment on the issue 'Reports: Portfolio' in that repo. You build in this repo only; the coordinator chat assigns tasks.
-
-# CLAUDE.md: data-analytics-portfolio
 
 ## 1. Project Goal
 
