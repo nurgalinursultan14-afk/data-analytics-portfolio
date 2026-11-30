@@ -6,6 +6,10 @@ A mid-table club needs a winger. Which wide forwards created the most danger per
 
 **Data:** [StatsBomb Open Data](https://github.com/statsbomb/open-data), used under StatsBomb's free non-commercial terms. Data source: **StatsBomb**.
 
+<a href="https://github.com/statsbomb/open-data"><img src="assets/statsbomb-logo.png" alt="StatsBomb logo" width="220"></a>
+
+*Data provided by StatsBomb. Logo from [StatsBomb's open-data repository](https://github.com/statsbomb/open-data/tree/master/img), used as their terms ask ([source note](assets/README.md)).*
+
 ## Key findings
 
 1. **Alexis Sánchez and Dimitri Payet lead a pool of 46 wide forwards.** Sánchez (Arsenal, score **82.5**) had the pool's highest non-penalty xG at **0.40 per 90** and 13 non-penalty goals. Payet (West Ham, **81.8**) made the most key passes at **3.75 per 90**, and 12 assists. De Bruyne, Mahrez and Coutinho complete the top five.
@@ -50,7 +54,8 @@ The Tableau Public version is built from the guide below. `prototype.py` draws i
    - *Percentile profile*: the six `p_*` fields as bars (Measure Names on Rows), with a reference line at 50.
    - *Shot map*: `Pitch y` on Columns and `Pitch x (vertical)` on Rows (axis 60 to 120), circles sized by `Shot size` and colored by `is_goal`. Add a half-pitch image as the background (*Map → Background Images*, x 0 to 80, y 60 to 120).
 5. **Dashboard:** 1200 × 800, tiles across the top and the three charts below, matching the prototype. Make the shortlist a **filter action** that drives the tiles, the profile and the shot map, and add the *Club tier* parameter control.
-6. **Publish** to Tableau Public. Credit StatsBomb in the dashboard footer, then put the link and a screenshot at the top of this section and on the portfolio front page.
+6. **Credit StatsBomb:** add an *Image* object with `assets/statsbomb-logo.png` (*Fit Image* on, about 160 px wide, unmodified) in the dashboard footer, next to a *Text* object reading "Data: StatsBomb Open Data". StatsBomb's terms ask any published work using their data to state the source and show their logo.
+7. **Publish** to Tableau Public. Check the logo and credit are visible on the published view, then put the link and a screenshot at the top of this section and on the portfolio front page.
 
 ## Excel version
 
