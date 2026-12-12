@@ -2,7 +2,7 @@
 
 A mid-table club needs a winger. Which wide forwards created the most danger per 90 minutes, which of them play for clubs that might sell, and does the shortlist survive a change in what we value? This project loads every event of all 380 Premier League 2015/16 matches from StatsBomb Open Data into SQLite, computes per-90 metrics in SQL with a minutes threshold, and ranks the position with percentiles.
 
-**Tools:** SQL (SQLite: CTEs, window functions `PERCENT_RANK` / `RANK` / `ROW_NUMBER`, self-joins, conditional aggregation, `UNION ALL` reshaping), Python (JSON flattening, pandas, matplotlib, SciPy Kendall's τ), Tableau Public (relationships, parameters, filter actions).
+**Tools:** SQL (SQLite: CTEs, window functions `PERCENT_RANK` / `RANK` / `ROW_NUMBER`, self-joins, conditional aggregation, `UNION ALL` reshaping), Python (JSON flattening, pandas, matplotlib, SciPy Kendall's τ).
 
 **Data:** [StatsBomb Open Data](https://github.com/statsbomb/open-data), used under StatsBomb's free non-commercial terms. Data source: **StatsBomb**.
 
@@ -20,14 +20,13 @@ A mid-table club needs a winger. Which wide forwards created the most danger per
 
 **So what?** For a mid-table club, the shortlist is Payet, Coutinho and Willian if the budget is large, and Deulofeu or Townsend if it isn't. Both of those last two need a closer look at a full season's minutes before any fee. The next step would be adding age, contract length and price, which StatsBomb's event data doesn't include.
 
-## Tableau dashboard
+## Dashboard prototype and Tableau guide
 
-<!-- TODO: Nurs adds the Tableau Public link and a screenshot here once published -->
-The Tableau Public version is built from the guide below. `prototype.py` draws its layout from the same extracts:
+No Tableau version is published yet; a build guide is below. `prototype.py` draws its layout from the same extracts:
 
 ![Python prototype of the scouting dashboard](output/prototype.png)
 
-*Python prototype. It opens on the best-scoring player outside the top six (Payet). In Tableau, clicking any player in the shortlist updates the tiles, the profile and the shot map.*
+*Python prototype. It opens on the best-scoring player outside the top six (Payet). In the planned Tableau version, clicking a player would update the tiles, the profile and the shot map.*
 
 `export_extracts.py` writes two tidy CSVs to `tableau/`. It checks that each player's shots add up to their non-penalty goals and xG in the analysis.
 
