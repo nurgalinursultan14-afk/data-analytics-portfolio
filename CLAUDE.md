@@ -1,5 +1,8 @@
 # CLAUDE.md: data-analytics-portfolio
 
+## Hub
+This is one of Nurs's projects. Before starting, read nurgalinursultan14-afk/desktop-tutorial: PROJECTS.md and ROLES.md. After each task, post your 5-line report as a comment on the issue 'Reports: Portfolio' in that repo. You build in this repo only; the coordinator chat assigns tasks.
+
 ## 1. Project Goal
 
 A public portfolio of end-to-end data analytics projects on real open data, owned by Nursultan (Nurs) Nurgali, a sophomore B.S. Data Analytics student looking for Summer or Winter 2027 internships in data, BI, business or sports analytics. Each project answers one business question, regenerates every number and chart from scripts, and ends in a finding a recruiter can quote. The aim is evidence that gets applications past the automated screen to a human: real SQL, Tableau, dbt, statistics and, next, a sports project.
