@@ -1,14 +1,14 @@
-# Olist Marketplace Dashboard, in Tableau
+# Olist Marketplace Dashboard
 
 An interactive dashboard for a marketplace operations manager. It answers three questions on one screen: **how are sales trending, where are deliveries late, and how much do late deliveries hurt reviews and repeat purchases?** It is built on the Olist data modeled in SQL in [project 06](../06-olist-ecommerce-sql/), so every number can be checked against that project.
 
-**Tools:** Tableau Public (KPIs, calculated fields, LOD expressions, parameters, dashboard actions), SQL (SQLite) and pandas for the extracts.
+**Tools:** HTML and JavaScript for the live dashboard, SQL (SQLite) and pandas for the extracts.
 
-> **Live interactive version:** [open the dashboard](https://nurgalinursultan14-afk.github.io/data-analytics-portfolio/olist-dashboard.html). Filter by month, category and state, and click a state to drill in. It's built by `build_web_dashboard.py` and served from `docs/`. The Tableau Public version is being built from the guide below. <!-- TODO: replace this line with the Tableau Public link and a screenshot -->
+> **Live interactive version:** [open the dashboard](https://nurgalinursultan14-afk.github.io/data-analytics-portfolio/olist-dashboard.html). Filter by month, category and state, and click a state to drill in. It's built by `build_web_dashboard.py` and served from `docs/`. A guide for building it in Tableau Public is below; no Tableau version is published yet.
 
 ![Python prototype of the dashboard](output/prototype.png)
 
-*Python prototype (`prototype.py`) of the layout. The Tableau version adds filters, tooltips and click-to-filter.*
+*Python prototype (`prototype.py`) of the layout. The live version adds filters and click-to-filter.*
 
 ## What the dashboard shows (Jan 2017 to Aug 2018)
 
