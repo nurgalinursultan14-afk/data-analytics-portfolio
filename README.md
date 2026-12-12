@@ -6,7 +6,7 @@ I turn messy public data into clear answers for the people who make decisions: S
 
 🌐 **Portfolio site:** [nurgalinursultan14-afk.github.io/data-analytics-portfolio](https://nurgalinursultan14-afk.github.io/data-analytics-portfolio/) · 📊 **[Live dashboard](https://nurgalinursultan14-afk.github.io/data-analytics-portfolio/olist-dashboard.html)**
 
-**Contact:** [GitHub](https://github.com/nurgalinursultan14-afk)
+**Contact:** [GitHub](https://github.com/nurgalinursultan14-afk) · [LinkedIn](https://www.linkedin.com/in/nursultan-nurgali-812626314/) · [Email](mailto:nurgalinursultan14@gmail.com) <!-- TODO: add · [Resume](link) once Nurs supplies it -->
 
 **Toolkit:** SQL (CTEs, window functions, star schemas, cohort and RFM analysis) · Python (pandas, statsmodels, scikit-learn, GeoPandas) · statistics (hypothesis tests, regression, power analysis, spatial autocorrelation) · dbt · forecasting · sports analytics (xG, per-90 scouting) · web scraping · pytest · git
 
@@ -73,9 +73,9 @@ Ranks every posting on the SimplifyJobs list with a transparent score. Tests cau
 
 ---
 
-## My part and the tools I used
+## My part
 
-Across these projects I chose the questions, picked the datasets and checked the results. I also wrote or changed some of the code myself. I used Claude as a coding assistant for a good part of the code, mainly in projects 07 to 10, and for the website, the automated checks and the README text.
+Across these projects I chose the questions, picked the datasets and checked the results. I also wrote or changed some of the code myself.
 
 ## Run it yourself
 
