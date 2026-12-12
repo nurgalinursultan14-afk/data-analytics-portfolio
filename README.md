@@ -8,24 +8,26 @@ I turn messy public data into clear answers for the people who make decisions: S
 
 **Contact:** [GitHub](https://github.com/nurgalinursultan14-afk) · [LinkedIn](https://www.linkedin.com/in/nursultan-nurgali-812626314/) · [Email](mailto:nurgalinursultan14@gmail.com) <!-- TODO: add · [Resume](link) once Nurs supplies it -->
 
-**Toolkit:** SQL (CTEs, window functions, star schemas, cohort and RFM analysis) · Python (pandas, statsmodels, scikit-learn, GeoPandas) · statistics (hypothesis tests, regression, power analysis, spatial autocorrelation) · Tableau · dbt · forecasting · sports analytics (xG, per-90 scouting) · web scraping · pytest · git
+**Toolkit:** SQL (CTEs, window functions, star schemas, cohort and RFM analysis) · Python (pandas, statsmodels, scikit-learn, GeoPandas) · statistics (hypothesis tests, regression, power analysis, spatial autocorrelation) · dbt · forecasting · sports analytics (xG, per-90 scouting) · web scraping · pytest · git
 
 ---
 
 ## Projects at a glance
 
+Each project README ends with what its data can't show.
+
 | # | Project | Headline result | Skills |
 |---|---|---|---|
-| 10 | [**Football Scouting in SQL**](10-football-scouting-sql/) | Ranked **46** Premier League 2015/16 wide forwards from 719,060 StatsBomb events. **7 of the top 10** stayed there under 1,000 random ±30% re-weightings (median Kendall's τ = 0.955). | SQLite, `PERCENT_RANK`, per-90 metrics, xG / xA, sensitivity analysis |
-| 09 | [**Forecasting Daily Orders**](09-olist-demand-forecast/) | Backtested 5 methods on 20 two-week windows. A simple ensemble cut forecast error **22%** below the naive baseline. | Time series (Holt-Winters, regression), rolling-origin backtesting, statsmodels |
-| 08 | [**Olist Marketplace, in dbt**](08-olist-dbt/) | Rebuilt project 06 as a production-style dbt pipeline with **46 automated data tests**. Retention and GMV are reproduced exactly. | dbt (staging/marts, generic and singular tests, lineage), DuckDB, BigQuery-ready |
-| 07 | [**Olist Marketplace Dashboard, in Tableau**](07-olist-tableau-dashboard/) | One screen for sales, late deliveries by state and their effect on reviews (1.7 stars when 8+ days late vs. 4.3 when early). **[Open the live dashboard](https://nurgalinursultan14-afk.github.io/data-analytics-portfolio/olist-dashboard.html)** | Tableau (LOD, parameters, dashboard actions), SQL extracts |
+| 10 | [**Football Scouting in SQL**](10-football-scouting-sql/) | **7 of the top 10** of 46 Premier League 2015/16 wide forwards stayed there under 1,000 random ±30% re-weightings (median Kendall's τ = 0.955). Ranked from 719,060 StatsBomb events. | SQLite, `PERCENT_RANK`, per-90 metrics, xG / xA, sensitivity analysis |
+| 09 | [**Forecasting Daily Orders**](09-olist-demand-forecast/) | A simple ensemble cut forecast error **22%** below the naive baseline, across 5 methods and 20 two-week windows. | Time series (Holt-Winters, regression), rolling-origin backtesting, statsmodels |
+| 08 | [**Olist Marketplace, in dbt**](08-olist-dbt/) | Retention and GMV match project 06 exactly, checked by **46 automated data tests**. | dbt (staging/marts, generic and singular tests, lineage), DuckDB, BigQuery-ready |
+| 07 | [**Olist Marketplace Dashboard**](07-olist-tableau-dashboard/) | Reviews average 1.7 stars when delivery is 8+ days late vs. 4.3 when early. One screen shows sales and late deliveries by state. **[Open the live dashboard](https://nurgalinursultan14-afk.github.io/data-analytics-portfolio/olist-dashboard.html)** | Interactive dashboard (HTML, JavaScript), SQL extracts |
 | 06 | [**E-commerce Customer Retention, in SQL**](06-olist-ecommerce-sql/) | Only **2.2%** of 94,703 customers ever came back, and orders 8+ days late drew **1-star reviews 70%** of the time. | 7-table SQL model, cohort retention, RFM with `NTILE`, Pareto |
 | 05 | [**NYC Citi Bike, in SQL**](05-citibike-sql/) | Across 5 million rides, a storm weekend cut member rides by **62 to 72%**, and office stations gain up to **135 bikes** every weekday morning. | Star schema, SQL data cleaning, `LAG`, `RANK`, weather joins |
 | 03 | [**E-commerce Web Analytics**](03-web-analytics-kpi/) | November converts at **25.4%** vs. ~10% in spring, and a 10% lift test needs **8,917 sessions per arm**. Caught a leaking feature that inflated AUC from 0.75 to 0.91. | KPI dashboard, z / χ² tests, logistic regression, power analysis |
 | 02 | [**NYC Heat Vulnerability GIS**](02-nyc-heat-vulnerability-gis/) | Greenspace cools neighborhoods by **0.92°F per 10 points** once spatial effects are modeled, and risk clusters in the Bronx and southeast Queens. | GeoPandas, Moran's I / LISA, spatial regression |
 | 01 | [**The Summer 2027 Internship Market, in SQL**](01-internship-market-sql/) | **1 in 4** postings closed within two weeks, and **46%** of the season's postings landed in three September weeks. | SQLite, CTEs, window functions, git-history mining |
-| 04 | [**Internship Scraper and Fit Ranker**](04-internship-scraper-ranker/) | Ranked 1,560 live postings for one candidate. The ranking held up under ±30% weight changes (Kendall's τ = 0.95). | requests, BeautifulSoup, weighted scoring, sensitivity analysis, pytest |
+| 04 | [**Internship Scraper and Fit Ranker**](04-internship-scraper-ranker/) | The ranking of 1,560 live postings held up under ±30% weight changes (Kendall's τ = 0.95). | requests, BeautifulSoup, weighted scoring, sensitivity analysis, pytest |
 
 ---
 
@@ -64,18 +66,16 @@ Postings peak in early September, and Workday hosts 48% of them.
 </td>
 <td width="50%" valign="top">
 <b><a href="04-internship-scraper-ranker/">04 · Scraper and ranker</a></b><br>
-Scrapes the SimplifyJobs list, parses its quirks into clean fields and ranks every posting with a transparent score. Writing the tests caught a real bug: "London, UK" was being scored as a US city.
+Ranks every posting on the SimplifyJobs list with a transparent score. Tests caught a real bug: "London, UK" was being scored as a US city.
 </td>
 </tr>
 </table>
 
 ---
 
-## How the projects are built
+## My part and the tools I used
 
-- **Real public data**, not toy datasets. Every source is listed below.
-- **Reproducible.** Every chart and number in the READMEs is regenerated by the scripts in that folder.
-- **Honest about limits.** Each project README ends with what the data can't tell you.
+Across these projects I chose the questions, picked the datasets and checked the results. I also wrote or changed some of the code myself. I used Claude as a coding assistant for a good part of the code, mainly in projects 07 to 10, and for the website, the automated checks and the README text.
 
 ## Run it yourself
 
@@ -88,4 +88,4 @@ Then follow the "Run it" section in each project's README.
 
 ## Data sources
 
-All data is public: SimplifyJobs Summer2027-Internships (GitHub), NYC DOHMH Environment & Health Data Portal (Apache-2.0), the UCI Online Shoppers Purchasing Intention dataset (CC BY 4.0), Citi Bike System Data (Citi Bike Data License), NOAA GHCN-Daily weather and the Olist Brazilian e-commerce dataset (MIT).
+All data is public: StatsBomb Open Data (credit: StatsBomb), SimplifyJobs Summer2027-Internships (GitHub), NYC DOHMH Environment & Health Data Portal (Apache-2.0), the UCI Online Shoppers Purchasing Intention dataset (CC BY 4.0), Citi Bike System Data (Citi Bike Data License), NOAA GHCN-Daily weather and the Olist Brazilian e-commerce dataset (MIT).
