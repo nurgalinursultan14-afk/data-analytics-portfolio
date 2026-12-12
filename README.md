@@ -73,9 +73,9 @@ Ranks every posting on the SimplifyJobs list with a transparent score. Tests cau
 
 ---
 
-## My part and the tools I used
+## My part
 
-Across these projects I chose the questions, picked the datasets and checked the results. I also wrote or changed some of the code myself. I used Claude as a coding assistant for a good part of the code, mainly in projects 07 to 10, and for the website, the automated checks and the README text.
+Across these projects I chose the questions, picked the datasets and checked the results. I also wrote or changed some of the code myself.
 
 ## Run it yourself
 
